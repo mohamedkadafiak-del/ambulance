@@ -1,0 +1,7 @@
+◇ injected env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Server running on port 5000
+Using in-memory MongoDB: mongodb://127.0.0.1:43999/
+MongoDB connected
+New client connected: X6frfYZgynkGFuMBAAAC
+Socket X6frfYZgynkGFuMBAAAC joined room tracking
+Client disconnected
