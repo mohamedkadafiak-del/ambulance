@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking History - LifeLine Connect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="checkAuth(); displayHistory();">
+    <nav>
+        <div class="logo">🚑 LifeLine Connect</div>
+        <ul>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="booking.html">Book Ambulance</a></li>
+            <li><a href="history.html">History</a></li>
+            <li><a href="#" onclick="logout()">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h2>Your Booking History</h2>
+        <div class="history-container" style="margin-top: 2rem;">
+            <table id="history-table">
+                <thead>
+                    <tr>
+                        <th>Date & Time</th>
+                        <th>Patient Name</th>
+                        <th>Emergency Type</th>
+                        <th>Pickup Location</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="history-body">
+                    <!-- History rows will be injected here -->
+                </tbody>
+            </table>
+            <div id="no-history" style="text-align: center; display: none; margin-top: 2rem;">
+                <p>No bookings found. <a href="booking.html">Book an ambulance now.</a></p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 LifeLine Connect - Ambulance Management System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

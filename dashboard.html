@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - LifeLine Connect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="checkAuth()">
+    <nav>
+        <div class="logo">🚑 LifeLine Connect</div>
+        <ul id="nav-links">
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="booking.html">Book Ambulance</a></li>
+            <li><a href="history.html">History</a></li>
+            <li><a href="#" onclick="logout()">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="dashboard-header">
+            <h1>Welcome, <span id="user-name">User</span>!</h1>
+            <p>Manage your ambulance bookings and view available services.</p>
+        </div>
+
+        <div class="quick-actions">
+            <div class="action-card">
+                <h3>Book Ambulance</h3>
+                <p>Request an emergency ambulance immediately.</p>
+                <a href="booking.html" class="btn btn-primary" style="margin-top: 1rem;">Book Now</a>
+            </div>
+            <div class="action-card">
+                <h3>Booking History</h3>
+                <p>View and manage your previous requests.</p>
+                <a href="history.html" class="btn btn-primary" style="margin-top: 1rem; background-color: #333;">View History</a>
+            </div>
+        </div>
+
+        <h2>Available Ambulances</h2>
+        <div class="ambulance-grid" id="ambulance-list">
+            <!-- Dummy data will be rendered here -->
+            <div class="ambulance-card">
+                <h4>Advanced Cardiac Life Support (ACLS)</h4>
+                <div class="status status-available">Available</div>
+                <p>Location: City Hospital Central</p>
+                <p>Equipped with ventilator and defibrillator.</p>
+            </div>
+            <div class="ambulance-card">
+                <h4>Basic Life Support (BLS)</h4>
+                <div class="status status-available">Available</div>
+                <p>Location: North Point Clinic</p>
+                <p>Standard medical transport with oxygen.</p>
+            </div>
+            <div class="ambulance-card">
+                <h4>Neonatal Ambulance</h4>
+                <div class="status status-available">Available</div>
+                <p>Location: Children's Specialty Hospital</p>
+                <p>Specialized for infant transport.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 LifeLine Connect - Ambulance Management System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

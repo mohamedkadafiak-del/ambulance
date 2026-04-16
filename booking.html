@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Ambulance - LifeLine Connect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="checkAuth()">
+    <nav>
+        <div class="logo">🚑 LifeLine Connect</div>
+        <ul>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="booking.html">Book Ambulance</a></li>
+            <li><a href="history.html">History</a></li>
+            <li><a href="#" onclick="logout()">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="form-container" style="max-width: 600px;">
+            <h2>Emergency Ambulance Booking</h2>
+            <form id="booking-form">
+                <div class="form-group">
+                    <label for="patient-name">Patient Name</label>
+                    <input type="text" id="patient-name" placeholder="Full name of patient" required>
+                </div>
+                <div class="form-group">
+                    <label for="pickup-location">Pickup Location</label>
+                    <input type="text" id="pickup-location" placeholder="Full address for pickup" required>
+                </div>
+                <div class="form-group">
+                    <label for="drop-location">Drop Location (Hospital)</label>
+                    <input type="text" id="drop-location" placeholder="Hospital name or address" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact-number">Contact Number</label>
+                    <input type="tel" id="contact-number" placeholder="Enter contact number" required>
+                </div>
+                <div class="form-group">
+                    <label for="emergency-type">Emergency Type</label>
+                    <select id="emergency-type" required>
+                        <option value="">Select Type</option>
+                        <option value="Accident">Accident</option>
+                        <option value="Medical Emergency">Medical Emergency</option>
+                        <option value="Cardiac Arrest">Cardiac Arrest</option>
+                        <option value="Pregnancy">Pregnancy / Labor</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Book Now</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 LifeLine Connect - Ambulance Management System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
